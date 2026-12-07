@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T22:24:01.992Z",
-  "summary": "Sincronización manual completa desde Consola CCO",
+  "updatedAt": "2026-12-07T11:32:00.561Z",
+  "summary": "Carga CCO: revisiones de cámaras 1 (REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -3161,6 +3161,11 @@
         "a": "Agencia Sur GYE",
         "d": "2026-06-29",
         "at": "2026-10-17T22:56:49.829Z"
+      },
+      "rembsqc": {
+        "a": "Agencia Sur GYE",
+        "d": "2026-11-27",
+        "at": "2026-12-07T11:31:59.240Z"
       }
     }
   },
@@ -3457,6 +3462,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643119240",
+      "timestamp": "2026-12-07 06:31",
+      "isoDate": "2026-12-07T11:31:59.240Z",
+      "filesCount": 1,
+      "fileNames": [
+        "REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx"
+      ],
+      "indicatorsUpdated": [
+        "revisiones de cámaras 1"
+      ],
+      "summary": "revisiones de cámaras 1 (REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx)",
+      "storedFiles": [
+        {
+          "originalName": "REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx",
+          "storedName": "20261207_063159_3789__REVISION_DE_CAMARAS_AG_TESALIA_SUR_GYE_27-11-2026.docx",
+          "size": 5671747,
+          "uploadedAt": "2026-12-07T11:31:59.239Z",
+          "url": "/api/github-sync?download=20261207_063159_3789__REVISION_DE_CAMARAS_AG_TESALIA_SUR_GYE_27-11-2026.docx"
+        }
+      ]
+    },
     {
       "id": "up_1795477605120",
       "timestamp": "2026-11-23 18:46",
