@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:33:19.983Z",
-  "summary": "Carga CCO: blindados (CONTROL DE BLINDADOS 2026.xlsx)",
+  "updatedAt": "2026-12-07T11:33:39.371Z",
+  "summary": "Carga CCO: validaciones (Validaciones 2025 - 2026.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -2295,95 +2295,110 @@
       }
     },
     "vl": {
-      "cur": "2026",
-      "prev": "2025",
-      "p25": 6825,
-      "asof": "2026-11-21",
       "y": {
         "2025": {
-          "tot": 8176,
+          "tot": 8402,
           "nd": 0,
           "m": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            751,
+            810,
+            661,
+            713,
+            775,
+            788,
+            756,
+            739,
+            507,
+            567,
+            836,
+            499
           ],
           "tipo": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "ag": {},
-          "multi": {},
-          "none": 0,
-          "al": 2
-        },
-        "2026": {
-          "tot": 7873,
-          "nd": 0,
-          "m": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "tipo": [
-            1260,
-            1968,
-            3385,
-            472,
-            236,
-            551
+            1876,
+            1896,
+            610,
+            88,
+            193,
+            3739
           ],
           "ag": {
-            "Agencia Norte GYE": 1039,
-            "Agencia Sur GYE": 860,
-            "Planta Tesalia GYE": 3972,
-            "Planta Milagro": 787,
-            "Agencia Salinas": 130,
-            "Edificio WorQ": 0,
-            "Agencia Manta": 490,
-            "Agencia Quevedo": 197,
-            "Agencia Atacames": 166,
-            "Agencia Santo Domingo": 140,
-            "Agencia Ibarra": 0,
-            "Planta Machachi": 66,
-            "Agencia Quito Norte": 1,
-            "Agencia Quito Sur": 0,
-            "Bodega MEMX Quito": 0,
-            "Agencia Ambato": 4,
-            "Planta y Agencia Machala": 18,
-            "Agencia Cuenca": 1,
-            "Agencia Latacunga": 0,
-            "Agencia Puyo": 0,
-            "Agencia Loja": 2
+            "Agencia Quevedo": 249,
+            "Agencia Atacames": 197,
+            "Agencia Manta": 524,
+            "Agencia Santo Domingo": 305,
+            "Agencia Salinas": 117,
+            "Planta Milagro": 562,
+            "Planta Machachi": 21,
+            "Planta Tesalia GYE": 2408,
+            "Agencia Sur GYE": 395,
+            "Agencia Cuenca": 24,
+            "Planta y Agencia Machala": 17,
+            "Agencia Norte GYE": 456,
+            "Edificio WorQ": 2
           },
-          "multi": {},
-          "none": 0,
-          "al": 11
+          "multi": {
+            "GYE-SALINAS-MILAGRO": 3061,
+            "UIO-IBARRA": 2,
+            "COSTA": 23
+          },
+          "none": 39,
+          "al": 75
+        },
+        "2026": {
+          "tot": 9475,
+          "nd": 0,
+          "m": [
+            810,
+            856,
+            1137,
+            981,
+            711,
+            782,
+            990,
+            626,
+            775,
+            1063,
+            678,
+            66
+          ],
+          "tipo": [
+            4049,
+            3930,
+            542,
+            207,
+            253,
+            494
+          ],
+          "ag": {
+            "Agencia Sur GYE": 991,
+            "Agencia Quevedo": 191,
+            "Agencia Manta": 534,
+            "Agencia Atacames": 196,
+            "Agencia Santo Domingo": 145,
+            "Agencia Ambato": 4,
+            "Agencia Cuenca": 1,
+            "Agencia Norte GYE": 1202,
+            "Planta Milagro": 905,
+            "Planta Tesalia GYE": 4653,
+            "Agencia Salinas": 145,
+            "Planta y Agencia Machala": 18,
+            "Planta Machachi": 69,
+            "Agencia Loja": 2,
+            "Agencia Quito Norte": 1
+          },
+          "multi": {
+            "UIO-IBARRA": 51,
+            "GYE-SALINAS-MILAGRO": 125
+          },
+          "none": 242,
+          "al": 114
         }
       },
-      "at": "2026-11-21T02:47:09.050Z"
+      "cur": "2026",
+      "prev": "2025",
+      "p25": 7994,
+      "asof": "2026-12-06",
+      "at": "2026-12-07T11:33:38.875Z"
     },
     "rev": {
       "r103gij9": {
@@ -3466,6 +3481,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643218876",
+      "timestamp": "2026-12-07 06:33",
+      "isoDate": "2026-12-07T11:33:38.875Z",
+      "filesCount": 1,
+      "fileNames": [
+        "Validaciones 2025 - 2026.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "validaciones"
+      ],
+      "summary": "validaciones (Validaciones 2025 - 2026.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "Validaciones 2025 - 2026.xlsx",
+          "storedName": "20261207_063338_825d__Validaciones_2025_-_2026.xlsx",
+          "size": 18309026,
+          "uploadedAt": "2026-12-07T11:33:38.875Z",
+          "url": "/api/github-sync?download=20261207_063338_825d__Validaciones_2025_-_2026.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643199671",
       "timestamp": "2026-12-07 06:33",
