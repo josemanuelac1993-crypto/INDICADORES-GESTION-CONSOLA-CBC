@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:32:44.125Z",
-  "summary": "Carga CCO: revisiones de cámaras 1 (REVISION DE CAMARAS PLANTA TESALIA GYE - CAIDA DE MOTO 31-10-2026.docx)",
+  "updatedAt": "2026-12-07T11:32:52.766Z",
+  "summary": "Carga CCO: revisiones de cámaras 1 (REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -3165,7 +3165,7 @@
       "rembsqc": {
         "a": "Agencia Sur GYE",
         "d": "2026-11-27",
-        "at": "2026-12-07T11:31:59.240Z"
+        "at": "2026-12-07T11:32:52.352Z"
       }
     }
   },
@@ -3462,6 +3462,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643172352",
+      "timestamp": "2026-12-07 06:32",
+      "isoDate": "2026-12-07T11:32:52.352Z",
+      "filesCount": 1,
+      "fileNames": [
+        "REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx"
+      ],
+      "indicatorsUpdated": [
+        "revisiones de cámaras 1"
+      ],
+      "summary": "revisiones de cámaras 1 (REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx)",
+      "storedFiles": [
+        {
+          "originalName": "REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx",
+          "storedName": "20261207_063252_cc8f__REVISION_DE_CAMARAS_AG_TESALIA_SUR_GYE_27-11-2026.docx",
+          "size": 5671747,
+          "uploadedAt": "2026-12-07T11:32:52.352Z",
+          "url": "/api/github-sync?download=20261207_063252_cc8f__REVISION_DE_CAMARAS_AG_TESALIA_SUR_GYE_27-11-2026.docx"
+        }
+      ]
+    },
     {
       "id": "up_1796643163809",
       "timestamp": "2026-12-07 06:32",
