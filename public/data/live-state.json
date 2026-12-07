@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:33:39.371Z",
-  "summary": "Carga CCO: validaciones (Validaciones 2025 - 2026.xlsx)",
+  "updatedAt": "2026-12-07T11:33:56.327Z",
+  "summary": "Carga CCO: supervisión (CONTROL DE SUPERVISION 2026.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -1915,91 +1915,91 @@
       ]
     },
     "sp": {
-      "at": "2026-11-23T23:15:01.748Z",
+      "at": "2026-12-07T11:33:55.312Z",
       "ag": {
         "Agencia Ambato": [
-          102,
-          550
+          108,
+          572
         ],
         "Agencia Atacames": [
-          65,
-          587
+          68,
+          612
         ],
         "Agencia Cuenca": [
-          102,
-          550
+          112,
+          568
         ],
         "Agencia Ibarra": [
-          75,
-          577
+          78,
+          602
         ],
         "Agencia Latacunga": [
-          86,
-          566
+          89,
+          591
         ],
         "Agencia Loja": [
-          244,
-          408
-        ],
-        "Agencia Manta": [
-          221,
+          249,
           431
         ],
+        "Agencia Manta": [
+          227,
+          453
+        ],
         "Agencia Norte GYE": [
-          643,
+          671,
           9
         ],
         "Agencia Puyo": [
           5,
-          647
+          675
         ],
         "Agencia Quevedo": [
-          149,
-          503
+          158,
+          522
         ],
         "Agencia Quito Norte": [
-          520,
-          132
+          539,
+          141
         ],
         "Agencia Quito Sur": [
-          497,
-          155
+          516,
+          164
         ],
         "Agencia Salinas": [
-          60,
-          592
+          68,
+          612
         ],
         "Agencia Santo Domingo": [
-          99,
-          553
+          100,
+          580
         ],
         "Agencia Sur GYE": [
-          607,
-          45
+          631,
+          49
         ],
         "Bodega MEMX Quito": [
-          497,
-          155
+          515,
+          165
         ],
         "Edificio WorQ": [
-          191,
-          461
+          200,
+          480
         ],
         "Planta Machachi": [
-          328,
-          324
+          343,
+          337
         ],
         "Planta Milagro": [
-          245,
-          407
+          251,
+          429
         ],
         "Planta Tesalia GYE": [
-          647,
+          675,
           5
         ],
         "Planta y Agencia Machala": [
-          137,
-          515
+          145,
+          535
         ]
       },
       "nat": [
@@ -2045,7 +2045,11 @@
         },
         {
           "m": "NOV",
-          "pct": 39.7
+          "pct": 40.3
+        },
+        {
+          "m": "DIC",
+          "pct": 34.5
         }
       ]
     },
@@ -3481,6 +3485,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643235313",
+      "timestamp": "2026-12-07 06:33",
+      "isoDate": "2026-12-07T11:33:55.312Z",
+      "filesCount": 1,
+      "fileNames": [
+        "CONTROL DE SUPERVISION 2026.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "supervisión"
+      ],
+      "summary": "supervisión (CONTROL DE SUPERVISION 2026.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "CONTROL DE SUPERVISION 2026.xlsx",
+          "storedName": "20261207_063355_8070__CONTROL_DE_SUPERVISION_2026.xlsx",
+          "size": 3808555,
+          "uploadedAt": "2026-12-07T11:33:55.312Z",
+          "url": "/api/github-sync?download=20261207_063355_8070__CONTROL_DE_SUPERVISION_2026.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643218876",
       "timestamp": "2026-12-07 06:33",
