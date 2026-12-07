@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:33:56.327Z",
-  "summary": "Carga CCO: supervisión (CONTROL DE SUPERVISION 2026.xlsx)",
+  "updatedAt": "2026-12-07T11:34:10.787Z",
+  "summary": "Carga CCO: bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -2186,7 +2186,7 @@
           90
         ]
       ],
-      "at": "2026-12-07T11:33:09.874Z"
+      "at": "2026-12-07T11:34:10.496Z"
     },
     "cam": {
       "at": "2026-11-23T23:14:33.643Z",
@@ -3485,6 +3485,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643250497",
+      "timestamp": "2026-12-07 06:34",
+      "isoDate": "2026-12-07T11:34:10.496Z",
+      "filesCount": 1,
+      "fileNames": [
+        "BLOQUEO DE PERSONAL ACTUALIZADO.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "bloqueo"
+      ],
+      "summary": "bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "BLOQUEO DE PERSONAL ACTUALIZADO.xlsx",
+          "storedName": "20261207_063410_410a__BLOQUEO_DE_PERSONAL_ACTUALIZADO.xlsx",
+          "size": 32773,
+          "uploadedAt": "2026-12-07T11:34:10.496Z",
+          "url": "/api/github-sync?download=20261207_063410_410a__BLOQUEO_DE_PERSONAL_ACTUALIZADO.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643235313",
       "timestamp": "2026-12-07 06:33",
