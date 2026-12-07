@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:34:23.250Z",
-  "summary": "Carga CCO: decomisos (CONTROL DE DECOMISOS 2026.xlsx)",
+  "updatedAt": "2026-12-07T11:34:33.011Z",
+  "summary": "Carga CCO: cámaras (Control de Camaras DICIEMBRE 2026..xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -2193,15 +2193,15 @@
       "at": "2026-12-07T11:34:10.496Z"
     },
     "cam": {
-      "at": "2026-11-23T23:14:33.643Z",
-      "date": "2026-11-22",
+      "at": "2026-12-07T11:34:32.624Z",
+      "date": "2026-12-06",
       "t": "N",
-      "op": 619,
-      "no": 0,
+      "op": 618,
+      "no": 1,
       "sites": {
         "Planta Tesalia GYE": [
-          173,
-          0
+          172,
+          1
         ],
         "Agencia Norte GYE": [
           41,
@@ -2286,7 +2286,7 @@
       }
     },
     "camm": {
-      "at": "2026-11-23T23:14:33.643Z",
+      "at": "2026-12-07T11:34:32.624Z",
       "months": {
         "OCT": {
           "cams": 618,
@@ -2298,6 +2298,12 @@
           "no": 6.52,
           "pct": 98.95,
           "n": 44,
+          "cams": 619
+        },
+        "DIC": {
+          "no": 3,
+          "pct": 99.52,
+          "n": 11,
           "cams": 619
         }
       }
@@ -3489,6 +3495,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643272624",
+      "timestamp": "2026-12-07 06:34",
+      "isoDate": "2026-12-07T11:34:32.624Z",
+      "filesCount": 1,
+      "fileNames": [
+        "Control de Camaras DICIEMBRE 2026..xlsx"
+      ],
+      "indicatorsUpdated": [
+        "cámaras"
+      ],
+      "summary": "cámaras (Control de Camaras DICIEMBRE 2026..xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "Control de Camaras DICIEMBRE 2026..xlsx",
+          "storedName": "20261207_063432_05f0__Control_de_Camaras_DICIEMBRE_2026.xlsx",
+          "size": 194895,
+          "uploadedAt": "2026-12-07T11:34:32.624Z",
+          "url": "/api/github-sync?download=20261207_063432_05f0__Control_de_Camaras_DICIEMBRE_2026.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643262962",
       "timestamp": "2026-12-07 06:34",
