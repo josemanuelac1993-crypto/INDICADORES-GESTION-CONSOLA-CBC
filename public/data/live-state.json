@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:34:33.011Z",
-  "summary": "Carga CCO: cámaras (Control de Camaras DICIEMBRE 2026..xlsx)",
+  "updatedAt": "2026-12-07T11:34:50.916Z",
+  "summary": "Carga CCO: novedades 11 fechas/turnos (REPORTES DE NOVEDADES DEL 01 AL 06 DE DICIEMBRE DEL 2026. - copia.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -1793,6 +1793,430 @@
             0
           ]
         }
+      },
+      "2026-12-01_D": {
+        "d": "2026-12-01",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.779Z",
+        "ag": {}
+      },
+      "2026-12-01_N": {
+        "d": "2026-12-01",
+        "t": "N",
+        "at": "2026-12-07T11:34:38.779Z",
+        "ag": {
+          "Agencia Norte GYE": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Sur GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-02_D": {
+        "d": "2026-12-02",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.779Z",
+        "ag": {
+          "Agencia Manta": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "Planta Tesalia GYE": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "Agencia Latacunga": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "Agencia Sur GYE": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Quevedo": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-02_N": {
+        "d": "2026-12-02",
+        "t": "N",
+        "at": "2026-12-07T11:34:38.780Z",
+        "ag": {
+          "Agencia Quevedo": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Sur GYE": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Norte GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-03_D": {
+        "d": "2026-12-03",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.781Z",
+        "ag": {
+          "Planta Tesalia GYE": [
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            2,
+            5,
+            0,
+            0
+          ],
+          "Agencia Quevedo": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "Agencia Norte GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-03_N": {
+        "d": "2026-12-03",
+        "t": "N",
+        "at": "2026-12-07T11:34:38.781Z",
+        "ag": {
+          "Planta Machachi": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Planta Tesalia GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "Agencia Quevedo": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-04_D": {
+        "d": "2026-12-04",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.781Z",
+        "ag": {
+          "Planta Tesalia GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "2026-12-04_N": {
+        "d": "2026-12-04",
+        "t": "N",
+        "at": "2026-12-07T11:34:38.782Z",
+        "ag": {
+          "Agencia Latacunga": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Agencia Loja": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          "Agencia Quevedo": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Norte GYE": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "Agencia Sur GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "Planta Tesalia GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-05_D": {
+        "d": "2026-12-05",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.782Z",
+        "ag": {
+          "Planta Tesalia GYE": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "Planta Milagro": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "2026-12-05_N": {
+        "d": "2026-12-05",
+        "t": "N",
+        "at": "2026-12-07T11:34:38.782Z",
+        "ag": {
+          "Agencia Quevedo": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "Agencia Norte GYE": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "Agencia Sur GYE": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "2026-12-06_D": {
+        "d": "2026-12-06",
+        "t": "D",
+        "at": "2026-12-07T11:34:38.782Z",
+        "ag": {
+          "Planta Tesalia GYE": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            1
+          ]
+        }
       }
     },
     "bl": {
@@ -3495,6 +3919,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643290635",
+      "timestamp": "2026-12-07 06:34",
+      "isoDate": "2026-12-07T11:34:50.634Z",
+      "filesCount": 1,
+      "fileNames": [
+        "REPORTES DE NOVEDADES DEL 01 AL 06 DE DICIEMBRE DEL 2026. - copia.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "novedades 11 fechas/turnos"
+      ],
+      "summary": "novedades 11 fechas/turnos (REPORTES DE NOVEDADES DEL 01 AL 06 DE DICIEMBRE DEL 2026. - copia.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "REPORTES DE NOVEDADES DEL 01 AL 06 DE DICIEMBRE DEL 2026. - copia.xlsx",
+          "storedName": "20261207_063450_24fd__REPORTES_DE_NOVEDADES_DEL_01_AL_06_DE_DICIEMBRE_DEL_2026._-_copia.xlsx",
+          "size": 15071772,
+          "uploadedAt": "2026-12-07T11:34:50.634Z",
+          "url": "/api/github-sync?download=20261207_063450_24fd__REPORTES_DE_NOVEDADES_DEL_01_AL_06_DE_DICIEMBRE_DEL_2026._-_copia.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643272624",
       "timestamp": "2026-12-07 06:34",
