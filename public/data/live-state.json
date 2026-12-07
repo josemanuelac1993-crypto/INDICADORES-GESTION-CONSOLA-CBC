@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:32:52.766Z",
-  "summary": "Carga CCO: revisiones de cámaras 1 (REVISION DE CAMARAS AG TESALIA SUR GYE 27-11-2026.docx)",
+  "updatedAt": "2026-12-07T11:33:10.204Z",
+  "summary": "Carga CCO: bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -2118,8 +2118,8 @@
       ]
     },
     "bq": {
-      "bloq": 177,
-      "desb": 28,
+      "bloq": 178,
+      "desb": 31,
       "mot": [
         [
           "DESVINCULACION",
@@ -2149,7 +2149,7 @@
         ],
         [
           "TRANSRRECARGO",
-          42
+          43
         ],
         [
           "EXACTOCARGA",
@@ -2175,10 +2175,10 @@
         ],
         [
           2026,
-          89
+          90
         ]
       ],
-      "at": "2026-11-23T23:14:22.068Z"
+      "at": "2026-12-07T11:33:09.874Z"
     },
     "cam": {
       "at": "2026-11-23T23:14:33.643Z",
@@ -3462,6 +3462,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643189875",
+      "timestamp": "2026-12-07 06:33",
+      "isoDate": "2026-12-07T11:33:09.874Z",
+      "filesCount": 1,
+      "fileNames": [
+        "BLOQUEO DE PERSONAL ACTUALIZADO.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "bloqueo"
+      ],
+      "summary": "bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "BLOQUEO DE PERSONAL ACTUALIZADO.xlsx",
+          "storedName": "20261207_063309_7df0__BLOQUEO_DE_PERSONAL_ACTUALIZADO.xlsx",
+          "size": 32773,
+          "uploadedAt": "2026-12-07T11:33:09.874Z",
+          "url": "/api/github-sync?download=20261207_063309_7df0__BLOQUEO_DE_PERSONAL_ACTUALIZADO.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643172352",
       "timestamp": "2026-12-07 06:32",
