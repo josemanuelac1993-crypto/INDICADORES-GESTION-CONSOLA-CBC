@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:34:10.787Z",
-  "summary": "Carga CCO: bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
+  "updatedAt": "2026-12-07T11:34:23.250Z",
+  "summary": "Carga CCO: decomisos (CONTROL DE DECOMISOS 2026.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -2054,26 +2054,26 @@
       ]
     },
     "dc": {
-      "at": "2026-11-23T23:15:18.541Z",
+      "at": "2026-12-07T11:34:22.961Z",
       "ag": {
-        "Agencia Ambato": 156,
+        "Agencia Ambato": 163,
         "Agencia Atacames": 340,
         "Agencia Cuenca": 0,
         "Agencia Ibarra": 4,
-        "Agencia Latacunga": 35,
+        "Agencia Latacunga": 39,
         "Agencia Loja": 1,
         "Agencia Manta": 782,
         "Agencia Norte GYE": 836,
         "Agencia Quevedo": 20,
         "Agencia Quito Norte": 0,
         "Agencia Quito Sur": 0,
-        "Agencia Salinas": 164,
+        "Agencia Salinas": 165,
         "Agencia Santo Domingo": 263,
         "Agencia Sur GYE": 6,
         "Planta Machachi": 0,
         "Planta Milagro": 0,
         "Planta Tesalia GYE": 0,
-        "Planta y Agencia Machala": 825,
+        "Planta y Agencia Machala": 849,
         "Edificio WorQ": 0,
         "Bodega MEMX Quito": 0,
         "Agencia Puyo": 0
@@ -2121,7 +2121,11 @@
         },
         {
           "m": "NOV",
-          "t": 201
+          "t": 208
+        },
+        {
+          "m": "DIC",
+          "t": 29
         }
       ]
     },
@@ -3485,6 +3489,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643262962",
+      "timestamp": "2026-12-07 06:34",
+      "isoDate": "2026-12-07T11:34:22.961Z",
+      "filesCount": 1,
+      "fileNames": [
+        "CONTROL DE DECOMISOS 2026.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "decomisos"
+      ],
+      "summary": "decomisos (CONTROL DE DECOMISOS 2026.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "CONTROL DE DECOMISOS 2026.xlsx",
+          "storedName": "20261207_063422_67ec__CONTROL_DE_DECOMISOS_2026.xlsx",
+          "size": 153036,
+          "uploadedAt": "2026-12-07T11:34:22.961Z",
+          "url": "/api/github-sync?download=20261207_063422_67ec__CONTROL_DE_DECOMISOS_2026.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643250497",
       "timestamp": "2026-12-07 06:34",
