@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:33:10.204Z",
-  "summary": "Carga CCO: bloqueo (BLOQUEO DE PERSONAL ACTUALIZADO.xlsx)",
+  "updatedAt": "2026-12-07T11:33:19.983Z",
+  "summary": "Carga CCO: blindados (CONTROL DE BLINDADOS 2026.xlsx)",
   "feedState": {
     "nov": {
       "2026-10-12_D": {
@@ -1796,71 +1796,71 @@
       }
     },
     "bl": {
-      "at": "2026-11-23T23:13:23.052Z",
+      "at": "2026-12-07T11:33:19.670Z",
       "ag": {
         "Agencia Ambato": [
-          202,
-          78
+          212,
+          80
         ],
         "Agencia Atacames": [
-          211,
-          69
+          221,
+          71
         ],
         "Agencia Cuenca": [
-          133,
-          147
+          140,
+          152
         ],
         "Agencia Ibarra": [
-          70,
-          210
+          73,
+          219
         ],
         "Agencia Latacunga": [
-          62,
-          218
+          65,
+          227
         ],
         "Agencia Loja": [
-          46,
-          234
+          48,
+          244
         ],
         "Agencia Manta": [
-          268,
+          280,
           12
         ],
         "Agencia Norte GYE": [
-          231,
-          49
-        ],
-        "Agencia Puyo": [
-          32,
-          248
-        ],
-        "Agencia Quevedo": [
-          87,
-          193
-        ],
-        "Agencia Quito Norte": [
-          223,
-          57
-        ],
-        "Agencia Quito Sur": [
-          221,
-          59
-        ],
-        "Agencia Salinas": [
-          84,
-          196
-        ],
-        "Agencia Santo Domingo": [
-          188,
-          92
-        ],
-        "Agencia Sur GYE": [
-          229,
+          241,
           51
         ],
-        "Planta y Agencia Machala": [
+        "Agencia Puyo": [
+          33,
+          259
+        ],
+        "Agencia Quevedo": [
+          92,
+          200
+        ],
+        "Agencia Quito Norte": [
+          233,
+          59
+        ],
+        "Agencia Quito Sur": [
+          231,
+          61
+        ],
+        "Agencia Salinas": [
           89,
-          191
+          203
+        ],
+        "Agencia Santo Domingo": [
+          197,
+          95
+        ],
+        "Agencia Sur GYE": [
+          239,
+          53
+        ],
+        "Planta y Agencia Machala": [
+          93,
+          199
         ]
       },
       "nat": [
@@ -1906,7 +1906,11 @@
         },
         {
           "m": "NOV",
-          "pct": 51.4
+          "pct": 52.6
+        },
+        {
+          "m": "DIC",
+          "pct": 59.4
         }
       ]
     },
@@ -3462,6 +3466,28 @@
     }
   ],
   "uploadHistory": [
+    {
+      "id": "up_1796643199671",
+      "timestamp": "2026-12-07 06:33",
+      "isoDate": "2026-12-07T11:33:19.670Z",
+      "filesCount": 1,
+      "fileNames": [
+        "CONTROL DE BLINDADOS 2026.xlsx"
+      ],
+      "indicatorsUpdated": [
+        "blindados"
+      ],
+      "summary": "blindados (CONTROL DE BLINDADOS 2026.xlsx)",
+      "storedFiles": [
+        {
+          "originalName": "CONTROL DE BLINDADOS 2026.xlsx",
+          "storedName": "20261207_063319_9b11__CONTROL_DE_BLINDADOS_2026.xlsx",
+          "size": 422650,
+          "uploadedAt": "2026-12-07T11:33:19.670Z",
+          "url": "/api/github-sync?download=20261207_063319_9b11__CONTROL_DE_BLINDADOS_2026.xlsx"
+        }
+      ]
+    },
     {
       "id": "up_1796643189875",
       "timestamp": "2026-12-07 06:33",
